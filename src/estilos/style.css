@@ -292,3 +292,47 @@ main { display: block; }
 }
 
 .form-select { border-color: var(--pinkie-rosa); }
+
+/* ====== Agregados EP3 (usan la paleta Pinkie) ====== */
+#root { display: flex; flex-direction: column; flex: 1; }
+main { flex: 1; }
+.aviso-flotante { position: fixed; top: 16px; right: 16px; z-index: 2000; max-width: 90vw; }
+.cantidad-input { width: 90px; }
+.estado-select { width: 180px; }
+.formulario-centrado { max-width: 520px; margin-left: auto; margin-right: auto; }
+.formulario-centrado.ancho { max-width: 820px; }
+.formulario-ancho { max-width: 760px; }
+.detalle-img { max-height: 480px; object-fit: cover; }
+.navbar-tienda .navbar-brand img { height: 60px; margin: 0; background: var(--pinkie-crema); border-radius: 50%; }
+.navbar-tienda .dropdown-menu { border-color: var(--pinkie-rosa); }
+.dropdown-item:hover { background-color: var(--pinkie-rosa); }
+.btn-outline-primary {
+    --bs-btn-color: var(--pinkie-rosa-fuerte); --bs-btn-border-color: var(--pinkie-rosa-fuerte);
+    --bs-btn-hover-color: var(--pinkie-crema); --bs-btn-hover-bg: var(--pinkie-rosa-fuerte); --bs-btn-hover-border-color: var(--pinkie-rosa-fuerte);
+    --bs-btn-active-color: var(--pinkie-crema); --bs-btn-active-bg: var(--pinkie-rosa-fuerte-osc); --bs-btn-active-border-color: var(--pinkie-rosa-fuerte-osc);
+}
+.text-primary { color: var(--pinkie-rosa-fuerte) !important; }
+.card { --bs-card-border-color: var(--pinkie-rosa); }
+.offcanvas { background-color: var(--pinkie-crema); }
+.list-group { --bs-list-group-border-color: var(--pinkie-rosa); }
+
+/* Carrusel hecho en React */
+.carrusel { background: var(--pinkie-rosa); overflow: hidden; height: 340px; border-radius: .5rem; }
+.carrusel-slide { position: absolute; inset: 0; opacity: 0; transition: opacity .6s; }
+.carrusel-slide.activo { opacity: 1; z-index: 1; }
+.carrusel-img { width: 100%; height: 100%; object-fit: cover; }
+.carrusel-texto { position: absolute; left: 5%; bottom: 15%; color: #fff; text-shadow: 0 1px 6px rgba(0,0,0,.7); max-width: 80%; }
+.carrusel-texto h2, .carrusel-texto p { color: #fff; }
+.carrusel-btn { position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; border: 0; background: rgba(61,28,37,.45); color: #fff; width: 40px; height: 40px; border-radius: 50%; }
+.carrusel-btn.izq { left: 10px; } .carrusel-btn.der { right: 10px; }
+.carrusel-puntos { position: absolute; bottom: 8px; width: 100%; text-align: center; z-index: 2; }
+.carrusel-puntos button { width: 10px; height: 10px; border-radius: 50%; border: 0; margin: 0 4px; background: rgba(255,255,255,.6); padding: 0; }
+.carrusel-puntos button.activo { background: #fff; }
+@media (max-width: 576px) { .carrusel { height: 210px; } .card-producto .card-img-top { height: 200px; } .hero-logo { width: 180px; } }
+
+/* Tallas */
+.tallas-lista { display: flex; flex-wrap: wrap; justify-content: center; gap: .35rem; }
+.talla-chip { min-width: 2rem; padding: .1rem .45rem; border: 1px solid var(--pinkie-rosa-fuerte); border-radius: .35rem; font-size: .8rem; color: var(--pinkie-rosa-fuerte); background: #fff; }
+.talla-chip.agotada { opacity: .45; text-decoration: line-through; }
+.selector-tallas { display: flex; flex-wrap: wrap; gap: .5rem; }
+.selector-tallas .btn { min-width: 3rem; }
